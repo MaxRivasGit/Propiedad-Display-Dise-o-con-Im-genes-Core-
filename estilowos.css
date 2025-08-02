@@ -1,0 +1,57 @@
+.main-content {
+    width: fixed;
+    height: fixed;
+    background-color: aliceblue;
+    display : flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+text-align: center;
+}
+
+.morado {
+    align-items: center;
+    background-color: darkviolet;
+    width: 950px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    margin: 50px;
+
+}
+.celeste {
+    align-items: center;
+    background-color: dodgerblue;
+    width: 950px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+
+}
+.verde {
+    align-items: center;
+    background-color: rgb(97, 151, 97);
+    width: 950px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+
+}
+#complemento {
+    align-items: center;
+    background-color: rgb(218, 218, 54);
+    width: 950px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    font-size: large;
+}
